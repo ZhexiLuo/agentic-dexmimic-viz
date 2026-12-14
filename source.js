@@ -1,3 +1,19 @@
+const allCases = document.querySelector('nav a[href="./"]');
+const from = document.referrer.split('?')[0];
+if (history.length > 1 && (from === allCases.href || from === allCases.href + 'index.html')) {
+  allCases.onclick = event => {
+    if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    history.back();
+  };
+}
+
+const source = document.querySelector('#source');
+document.querySelector('a[href="#source"]').onclick = event => {
+  event.preventDefault();
+  source.scrollIntoView();
+};
+
 const id = new URLSearchParams(location.search).get('case');
 const cases = await fetch('cases.json').then(response => response.json());
 const task = cases.find(item => item.id === id);
@@ -6,7 +22,6 @@ document.querySelector('h1').textContent = task.method;
 document.querySelector('.eyebrow').textContent = `${task.dataset} / ${task.model}`;
 if (task.note) document.querySelector('h1').after(task.note);
 
-const source = document.querySelector('#source');
 const tablist = source.querySelector('[role="tablist"]');
 const picker = source.querySelector('select');
 const tabs = task.files.map((file, index) => {

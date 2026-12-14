@@ -1,3 +1,4 @@
+history.scrollRestoration = 'manual';
 const cases = await fetch('cases.json').then(response => response.json());
 const filters = [...document.querySelectorAll('select')];
 const search = document.querySelector('input');
@@ -50,5 +51,18 @@ function render() {
 }
 
 document.querySelector('.filters').addEventListener('input', render);
-window.addEventListener('pageshow', render);
+document.querySelector('tbody').addEventListener('click', event => {
+  if (!event.target.closest('a')) return;
+  history.replaceState({
+    filters: filters.map(select => select.value),
+    query: search.value,
+    scrollY
+  }, '');
+});
+
+if (history.state) {
+  filters.forEach((select, i) => select.value = history.state.filters[i]);
+  search.value = history.state.query;
+}
 render();
+if (history.state) scrollTo(0, history.state.scrollY);
