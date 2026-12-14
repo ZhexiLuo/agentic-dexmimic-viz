@@ -1,0 +1,224 @@
+[
+  {
+    "id": "20230930_121",
+    "model": "GPT-6 Extra",
+    "dataset": "TACO",
+    "method": "Grasp IK and servo feedforward",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100,
+    "auxiliary": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "hand": 1.7589441167426365,
+    "tips": 1.0933093738683544,
+    "seconds": 948.45,
+    "updated": "2026-12-14T12:43:24+00:00",
+    "files": [
+      "main.py"
+    ]
+  },
+  {
+    "id": "20231002_063",
+    "model": "GPT-6 Extra",
+    "dataset": "TACO",
+    "method": "Grip-Track",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100,
+    "auxiliary": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "hand": 1.6842409061356005,
+    "tips": 1.2851084745246137,
+    "seconds": 1266.3,
+    "updated": "2026-12-14T12:48:41+00:00",
+    "files": [
+      "main.py",
+      "build_plan.py",
+      "posture.py"
+    ]
+  },
+  {
+    "id": "20231005_018",
+    "model": "GPT-6 Extra",
+    "dataset": "TACO",
+    "method": "Bimanual IK and CMA-ES trajectory optimization",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100,
+    "auxiliary": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "hand": 2.148027865572518,
+    "tips": 1.581356875097459,
+    "seconds": 1612.77,
+    "updated": "2026-12-14T12:54:28+00:00",
+    "files": [
+      "main.py"
+    ]
+  },
+  {
+    "id": "20231010_188",
+    "model": "GPT-6 Extra",
+    "dataset": "TACO",
+    "method": "Bimanual pinch IK",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100,
+    "auxiliary": [
+      100,
+      0,
+      100,
+      0
+    ],
+    "hand": 2.4927263749191684,
+    "tips": 1.6436236717998685,
+    "seconds": 2034.24,
+    "updated": "2026-12-14T13:01:29+00:00",
+    "files": [
+      "main.py"
+    ]
+  },
+  {
+    "id": "20231020_088",
+    "model": "GPT-6 Extra",
+    "dataset": "TACO",
+    "method": "Contact IK and predictive wrist control",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100,
+    "auxiliary": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "hand": 1.8672118036227967,
+    "tips": 1.4795736945318891,
+    "seconds": 1188.91,
+    "updated": "2026-12-14T12:47:24+00:00",
+    "files": [
+      "main.py"
+    ]
+  },
+  {
+    "id": "20231031_116",
+    "model": "GPT-6 Extra",
+    "dataset": "TACO",
+    "method": "GripTrack",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100,
+    "auxiliary": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "hand": 2.031405643980815,
+    "tips": 1.4930323079543983,
+    "seconds": 1004.72,
+    "updated": "2026-12-14T12:44:20+00:00",
+    "files": [
+      "main.py"
+    ]
+  },
+  {
+    "id": "20231031_174",
+    "model": "GPT-6 Extra",
+    "dataset": "TACO",
+    "method": "Bimanual grasp IK with wrist feedforward",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100,
+    "auxiliary": [
+      100,
+      60,
+      100,
+      60
+    ],
+    "hand": 2.2864765570621337,
+    "tips": 1.9660416374779337,
+    "seconds": 1925.95,
+    "updated": "2026-12-14T12:59:41+00:00",
+    "files": [
+      "main.py"
+    ]
+  },
+  {
+    "id": "20231103_139",
+    "model": "GPT-6 Extra",
+    "dataset": "TACO",
+    "method": "Bimanual contact IK",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100,
+    "auxiliary": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "hand": 2.145522516113048,
+    "tips": 1.642619274337131,
+    "seconds": 1428.26,
+    "updated": "2026-12-14T12:51:23+00:00",
+    "files": [
+      "main.py"
+    ]
+  },
+  {
+    "id": "20231103_190",
+    "model": "GPT-6 Extra",
+    "dataset": "TACO",
+    "method": "Brush-body pinch with inverse dynamics",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100,
+    "auxiliary": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "hand": 2.1279814355390814,
+    "tips": 1.730276574705632,
+    "seconds": 1274.86,
+    "updated": "2026-12-14T12:48:50+00:00",
+    "files": [
+      "main.py"
+    ]
+  },
+  {
+    "id": "20231104_133",
+    "model": "GPT-6 Extra",
+    "dataset": "TACO",
+    "method": "Bimanual contact-constrained IK and trajectory search",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100,
+    "auxiliary": [
+      100,
+      100,
+      100,
+      100
+    ],
+    "hand": 2.086122893164366,
+    "tips": 1.4173768391811175,
+    "seconds": 1784.88,
+    "updated": "2026-12-14T12:57:20+00:00",
+    "files": [
+      "main.py"
+    ]
+  }
+]

@@ -1,0 +1,4 @@
+agent/
+.agent/
+__pycache__/
+.DS_Store

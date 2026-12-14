@@ -1,0 +1,14 @@
+nav { display: flex; justify-content: space-between; margin: 0 0 20px; }
+nav a { display: flex; gap: 6px; align-items: center; font-size: 13px; color: #95caff; text-decoration: none; padding: 6px 0; }
+nav a:hover { text-decoration: underline; }
+nav svg { width: 16px; height: 16px; }
+#source h3 { color: #73d9bf; font: 600 13px monospace; }
+#source pre {
+  background: #0d1520;
+  font: 12px/1.65 ui-monospace, Consolas, monospace;
+  border-radius: 6px;
+  padding: 14px;
+  overflow-x: auto;
+  tab-size: 4;
+}
+#panel { overflow-wrap: anywhere; }

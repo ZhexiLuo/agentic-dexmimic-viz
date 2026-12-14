@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101418">
+  <link rel="icon" href="data:,">
+  <title>Agentic DexMimic · Evaluation results</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <script type="module" src="dashboard.js"></script>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1><svg aria-hidden="true"><use href="icons.svg#Boxes"/></svg>Agentic DexMimic</h1>
+      <span>Evaluation results</span>
+      <small id="updated"></small>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="summary">
+      <div><svg><use href="icons.svg#Layers"/></svg>Cases<strong id="total"></strong></div>
+      <div><svg><use href="icons.svg#CircleCheck"/></svg>Passed<strong id="passed"></strong></div>
+      <div><svg><use href="icons.svg#Activity"/></svg>Primary SR<strong id="rate"></strong></div>
+      <div><svg><use href="icons.svg#Timer"/></svg>Avg. runtime<strong id="average"></strong></div>
+    </div>
+    <div class="filters">
+      <select aria-label="Model" id="model"><option value="">All models</option></select>
+      <select aria-label="Status" id="status"><option value="">All statuses</option></select>
+      <select aria-label="Dataset" id="dataset"><option value="">All datasets</option></select>
+      <label><svg aria-hidden="true"><use href="icons.svg#Search"/></svg>
+        <input type="search" placeholder="Search case or method" aria-label="Search case or method">
+      </label>
+    </div>
+    <table>
+      <thead>
+        <tr><th>Case</th><th>Model</th><th>Status</th><th>Primary SR</th><th>Auxiliary SR (%)</th>
+          <th>Hand / tips (cm)</th><th>Method</th><th>Runtime</th><th>Replay</th></tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <p id="empty" hidden>No matching cases.</p>
+    <footer>
+      <p>Sharpa Wave · MuJoCo sim-dr · Evaluation seeds 100–104 · Replay seed 100</p>
+      <p>Success requires all five seeds to pass. Auxiliary rates are SR-Obj-Max / SR-Obj-Mean / SR-Max / SR-Mean. Hand and fingertip values are mean errors.</p>
+    </footer>
+  </main>
+</body>
+</html>
