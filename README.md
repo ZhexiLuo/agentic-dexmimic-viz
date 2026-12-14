@@ -6,8 +6,8 @@ All viewer assets, recordings and displayed Python files are served from this re
 
 The TACO run shown as GPT-6 Extra used the launch identifier `gpt-6.3-astra`.
 The table summarizes seeds 100–104. Each interactive replay shows seed 100.
-The source panel shows the delivered control code. The simulator and offline
-planning experiments are outside this visualization repository.
+The source panel opens the algorithm first. Each tab shows a separate file
+from the selected solution, including the controller entry point.
 
 For manual updates, add the recording under `data/`, its preview under `thumbs/`,
 and the original scripts under `source/<id>/`. Add a matching record to

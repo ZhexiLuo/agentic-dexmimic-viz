@@ -2,13 +2,51 @@ nav { display: flex; justify-content: space-between; margin: 0 0 20px; }
 nav a { display: flex; gap: 6px; align-items: center; font-size: 13px; color: #95caff; text-decoration: none; padding: 6px 0; }
 nav a:hover { text-decoration: underline; }
 nav svg { width: 16px; height: 16px; }
-#source h3 { color: #73d9bf; font: 600 13px monospace; }
+#source .files {
+  display: flex;
+  position: sticky;
+  top: 0;
+  background: #142031;
+  border-bottom: var(--rule);
+}
+#source [role="tablist"] { display: flex; flex: 1; overflow-x: auto; scrollbar-width: thin; }
+#source select {
+  width: 40px;
+  border: 0;
+  border-radius: 0;
+  border-left: var(--rule);
+  background: #142031;
+  padding: 0 5px 0 20px;
+  text-indent: 100%;
+}
+#source select option { text-indent: 0; }
+#source .files:has(button:only-child) select { display: none; }
+#source button {
+  flex: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  border-radius: 4px 4px 0 0;
+  min-height: 44px;
+  padding: 8px 11px;
+  background: transparent;
+  color: #bac8d9;
+  font: 13px ui-monospace, Consolas, monospace;
+}
+#source button:hover { background: #263b51; }
+#source button[aria-selected="true"] {
+  color: #73d9bf;
+  background: #0d1520;
+  border-bottom-color: currentColor;
+}
+#source button:focus-visible { outline-offset: -3px; }
 #source pre {
   background: #0d1520;
-  font: 12px/1.65 ui-monospace, Consolas, monospace;
-  border-radius: 6px;
-  padding: 14px;
-  overflow-x: auto;
+  font: 13px/1.6 ui-monospace, Consolas, monospace;
+  border-radius: 0 0 6px 6px;
+  margin: 0;
+  min-height: 50vh;
+  padding: 12px;
+  white-space: pre-wrap;
   tab-size: 4;
 }
 #panel { overflow-wrap: anywhere; }
