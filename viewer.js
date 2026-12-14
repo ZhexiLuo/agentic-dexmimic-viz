@@ -7,6 +7,7 @@ const [D, handGeometry] = await Promise.all([caseId, 'sharpa'].map(async name =>
   return response.json();
 }));
 D.geometry.push(...handGeometry);
+D.hands = await fetch(`data/hands-${D.task_id}.json`).then(response => response.json());
 const $ = id => document.getElementById(id);
 
 function decode(text, Type = Float32Array) {

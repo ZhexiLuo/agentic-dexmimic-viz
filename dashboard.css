@@ -58,7 +58,9 @@ img { border-radius: 5px; border: 1px solid var(--line); }
 .status span { display: inline-block; padding: 3px 9px; border-radius: 5px; text-transform: capitalize; color: #ffac9f; background: #402629; }
 .status .success { color: var(--green); background: #18372e; }
 .primary small { margin-left: 5px; }
-.method { white-space: normal; max-width: 265px; }
+.case div, .method { white-space: normal; overflow-wrap: anywhere; }
+.case div { max-width: 145px; }
+.method { max-width: 265px; }
 .auxiliary, .hand, .runtime { color: #c0cbd6; }
 a { gap: 6px; justify-content: center; padding: 8px 10px; border: 1px solid #3b5f82; border-radius: 6px; color: #a6d0ff; background: #1a3149; text-decoration: none; font-weight: 600; }
 a:hover { background: #264968; color: white; }
@@ -103,7 +105,8 @@ footer { padding: 16px 0 26px; font-size: 12px; line-height: 1.8; color: var(--m
   select { padding: 0 3px; font-size: 12px; }
   input { font-size: 16px; }
   tr { grid-template-columns: 1fr auto; padding: 14px 12px; gap: 8px 3px; }
-  .case { grid-area: 1 / 1; }
+  .case { grid-area: 1 / 1; min-width: 0; }
+  .case img { flex-shrink: 0; }
   .replay { grid-area: 1 / 2; }
   a { min-height: 42px; }
   .method { grid-area: 2 / 1 / 3 / -1; }

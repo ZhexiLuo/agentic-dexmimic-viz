@@ -28,6 +28,33 @@
     ]
   },
   {
+    "id": "opus-taco-20230930_121",
+    "name": "20230930_121",
+    "sequence": "seq_20230930_121",
+    "model": "Claude Opus 5.5",
+    "dataset": "TACO",
+    "method": "Kinematic IK retargeting of the human demo replayed through a learned wrist pre-filter",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.5777689461983444,
+    "tips": 1.708651191848012,
+    "seconds": 1922.42,
+    "updated": "2026-12-14T16:23:16.389083+00:00",
+    "files": [
+      "retarget.py",
+      "plan.py",
+      "tools/ilc.py",
+      "main.py"
+    ]
+  },
+  {
     "id": "20231002_063",
     "model": "GPT-6 Extra",
     "dataset": "TACO",
@@ -49,6 +76,33 @@
       "build_plan.py",
       "posture.py",
       "grip.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-taco-20231002_063",
+    "name": "20231002_063",
+    "sequence": "seq_20231002_063",
+    "model": "Claude Opus 5.5",
+    "dataset": "TACO",
+    "method": "Collision-aware keypoint IK with feed-forward wrist-servo inversion and scheduled grasp",
+    "status": "failure",
+    "seeds": "1/5",
+    "sr": 20.0,
+    "auxiliary": [
+      80.0,
+      100.0,
+      80.0,
+      100.0
+    ],
+    "hand": 1.5407701047248672,
+    "tips": 1.2212249141719151,
+    "seconds": 4848.88,
+    "updated": "2026-12-14T17:12:02.857232+00:00",
+    "files": [
+      "retarget.py",
+      "plan.py",
+      "controller.py",
       "main.py"
     ]
   },
@@ -89,6 +143,35 @@
       "sim.py",
       "sim.cpp",
       "testplan.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-taco-20231005_018",
+    "name": "20231005_018",
+    "sequence": "seq_20231005_018",
+    "model": "Claude Opus 5.5",
+    "dataset": "TACO",
+    "method": "Contact-aware keypoint IK with closed-loop pose-servo tracking",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 1.9706730583746943,
+    "tips": 1.9708834093288918,
+    "seconds": 3824.35,
+    "updated": "2026-12-14T17:28:22.969769+00:00",
+    "files": [
+      "ik.py",
+      "plan.py",
+      "build_plan.py",
+      "controller.py",
+      "sim.py",
       "main.py"
     ]
   },
@@ -143,6 +226,32 @@
     ]
   },
   {
+    "id": "opus-taco-20231010_188",
+    "name": "20231010_188",
+    "sequence": "seq_20231010_188",
+    "model": "Claude Opus 5.5",
+    "dataset": "TACO",
+    "method": "Keypoint-IK retargeting with pose-servo feedforward and contact-driven grasp closure",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 1.5942130979328346,
+    "tips": 1.415252806009915,
+    "seconds": 2985.18,
+    "updated": "2026-12-14T17:14:23.803113+00:00",
+    "files": [
+      "kpik.py",
+      "plan.py",
+      "main.py"
+    ]
+  },
+  {
     "id": "20231020_088",
     "model": "GPT-6 Extra",
     "dataset": "TACO",
@@ -173,6 +282,38 @@
       "left/plan.py",
       "left/ik.py",
       "left/geo.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-taco-20231020_088",
+    "name": "20231020_088",
+    "sequence": "seq_20231020_088",
+    "model": "Claude Opus 5.5",
+    "dataset": "TACO",
+    "method": "Keypoint-IK retargeting with contact-aware pinch grasp, servo feedforward and object-feedback wrist correction",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      40.0,
+      0.0,
+      40.0
+    ],
+    "hand": 1.9906132736071196,
+    "tips": 1.942365863120759,
+    "seconds": 3942.12,
+    "updated": "2026-12-14T17:30:20.752053+00:00",
+    "files": [
+      "src/retarget.py",
+      "src/contact_targets.py",
+      "src/grasp.py",
+      "src/plan.py",
+      "src/feedback.py",
+      "src/pipeline.py",
+      "src/cem.py",
+      "src/local_eval.py",
       "main.py"
     ]
   },
@@ -212,6 +353,33 @@
     ]
   },
   {
+    "id": "opus-taco-20231031_116",
+    "name": "20231031_116",
+    "sequence": "seq_20231031_116",
+    "model": "Claude Opus 5.5",
+    "dataset": "TACO",
+    "method": "Contact-aware keypoint IK retargeting with feedforward wrist servo tracking",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.6478222476465496,
+    "tips": 2.6554268916202175,
+    "seconds": 3041.35,
+    "updated": "2026-12-14T17:15:19.990478+00:00",
+    "files": [
+      "retarget.py",
+      "grip.py",
+      "controller.py",
+      "main.py"
+    ]
+  },
+  {
     "id": "20231031_174",
     "model": "GPT-6 Extra",
     "dataset": "TACO",
@@ -244,6 +412,33 @@
       "adjust.py",
       "audit.py",
       "test.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-taco-20231031_174",
+    "name": "20231031_174",
+    "sequence": "seq_20231031_174",
+    "model": "Claude Opus 5.5",
+    "dataset": "TACO",
+    "method": "MANO keypoint IK retargeting with SE(3) servo-lead plan replay",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 6.470734845925783,
+    "tips": 7.43708869107805,
+    "seconds": 2491.44,
+    "updated": "2026-12-14T17:06:10.083467+00:00",
+    "files": [
+      "retarget/kin.py",
+      "retarget/build.py",
+      "build_plan.py",
       "main.py"
     ]
   },
@@ -302,6 +497,34 @@
     ]
   },
   {
+    "id": "opus-taco-20231103_139",
+    "name": "20231103_139",
+    "sequence": "seq_20231103_139",
+    "model": "Claude Opus 5.5",
+    "dataset": "TACO",
+    "method": "Keypoint IK retargeting with feedforward pose-servo playback",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 1.5746680631160113,
+    "tips": 1.338197080753416,
+    "seconds": 2723.62,
+    "updated": "2026-12-14T17:10:02.330618+00:00",
+    "files": [
+      "retarget.py",
+      "grasp.py",
+      "controller.py",
+      "localsim.py",
+      "main.py"
+    ]
+  },
+  {
     "id": "20231103_190",
     "model": "GPT-6 Extra",
     "dataset": "TACO",
@@ -327,6 +550,37 @@
       "base.py",
       "hold.py",
       "check.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-taco-20231103_190",
+    "name": "20231103_190",
+    "sequence": "seq_20231103_190",
+    "model": "Claude Opus 5.5",
+    "dataset": "TACO",
+    "method": "Contact-band penetration-aware keypoint IK with servo feedforward",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.064582649458385,
+    "tips": 1.8831536930071195,
+    "seconds": 4387.19,
+    "updated": "2026-12-14T17:37:45.843995+00:00",
+    "files": [
+      "retarget_ik.py",
+      "probe_model.py",
+      "hoi_analysis.py",
+      "ik.py",
+      "grasp.py",
+      "planner3.py",
+      "local_sim.py",
       "main.py"
     ]
   },
@@ -366,6 +620,2246 @@
       "sim.py",
       "roll.cpp",
       "pack.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-taco-20231104_133",
+    "name": "20231104_133",
+    "sequence": "seq_20231104_133",
+    "model": "Claude Opus 5.5",
+    "dataset": "TACO",
+    "method": "Bimanual MANO-to-SHARPA IK retargeting with inverse-dynamics wrist feedforward and pre-grasp targets",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 1.7649772679373394,
+    "tips": 1.3280129366711253,
+    "seconds": 2513.7,
+    "updated": "2026-12-14T17:06:32.418118+00:00",
+    "files": [
+      "retarget.py",
+      "plan.py",
+      "control.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-hot3d-p0001_8d136980_seg016",
+    "name": "P0001_8d136980_seg016",
+    "sequence": "P0001_8d136980_seg016",
+    "model": "GPT-6 Extra",
+    "dataset": "HOT3D",
+    "method": "Bimanual Pad-Constrained IK with Inverse Dynamics",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "hand": 1.8264520403785123,
+    "tips": 1.3208238819355251,
+    "seconds": 1002.93,
+    "updated": "2026-12-14T16:07:56.899897+00:00",
+    "files": [
+      "ik.py",
+      "grasp.py",
+      "plan.py",
+      "local_eval.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-hot3d-p0001_8d136980_seg016",
+    "name": "P0001_8d136980_seg016",
+    "sequence": "P0001_8d136980_seg016",
+    "model": "Claude Opus 5.5",
+    "dataset": "HOT3D",
+    "method": "Contact-aware keypoint IK with pose-servo feedforward and object-pose grasp correction",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.1446239178826554,
+    "tips": 2.262847373319573,
+    "seconds": 3822.88,
+    "updated": "2026-12-14T16:54:56.852283+00:00",
+    "files": [
+      "retarget.py",
+      "plan.py",
+      "servo_ff.py",
+      "controller.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-hot3d-p0001_9b6feab7_seg017",
+    "name": "P0001_9b6feab7_seg017",
+    "sequence": "P0001_9b6feab7_seg017",
+    "model": "GPT-6 Extra",
+    "dataset": "HOT3D",
+    "method": "Bimanual Edge Grasp with Inverse Dynamics",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      80.0,
+      100.0,
+      80.0
+    ],
+    "hand": 1.7792877552351811,
+    "tips": 0.9771737888961628,
+    "seconds": 1090.13,
+    "updated": "2026-12-14T16:09:24.102763+00:00",
+    "files": [
+      "ik.py",
+      "plan.py",
+      "transport.py",
+      "paired.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-hot3d-p0001_9b6feab7_seg017",
+    "name": "P0001_9b6feab7_seg017",
+    "sequence": "P0001_9b6feab7_seg017",
+    "model": "Claude Opus 5.5",
+    "dataset": "HOT3D",
+    "method": "Keypoint-IK bimanual end-face squeeze with servo feedforward and robust iterative learning control",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      0.0,
+      100.0,
+      0.0
+    ],
+    "hand": 2.2818011323999547,
+    "tips": 1.761395875290195,
+    "seconds": 3688.75,
+    "updated": "2026-12-14T16:52:42.723963+00:00",
+    "files": [
+      "method/retarget_ik.py",
+      "method/grasp.py",
+      "method/feedforward.py",
+      "method/sim_replica.py",
+      "method/build_plan.py",
+      "method/feedback.py",
+      "method/controller.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-hot3d-p0001_a9d6c83d_seg017",
+    "name": "P0001_a9d6c83d_seg017",
+    "sequence": "P0001_a9d6c83d_seg017",
+    "model": "GPT-6 Extra",
+    "dataset": "HOT3D",
+    "method": "Slip-compensated bimanual grasp IK with inverse dynamics",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "hand": 1.6761301641139965,
+    "tips": 1.0519951730167776,
+    "seconds": 1303.18,
+    "updated": "2026-12-14T16:31:07.287088+00:00",
+    "files": [
+      "kinematics.py",
+      "plan.py",
+      "pipe_eval.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-hot3d-p0001_a9d6c83d_seg017",
+    "name": "P0001_a9d6c83d_seg017",
+    "sequence": "P0001_a9d6c83d_seg017",
+    "model": "Claude Opus 5.5",
+    "dataset": "HOT3D",
+    "method": "Keypoint-IK retargeting with contact-gated finger squeeze and servo feed-forward",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 1.673631215519695,
+    "tips": 1.9537307896164158,
+    "seconds": 3107.1,
+    "updated": "2026-12-14T17:12:33.908822+00:00",
+    "files": [
+      "method/shapa_retarget/retarget.py",
+      "method/shapa_retarget/plan.py",
+      "method/shapa_retarget/grasp.py",
+      "method/shapa_retarget/squeeze.py",
+      "method/shapa_retarget/closure.py",
+      "method/shapa_retarget/controller.py",
+      "method/prepare_plan.py",
+      "method/shapa_retarget/main.py"
+    ]
+  },
+  {
+    "id": "astra-hot3d-p0001_b2bcbe28_seg015",
+    "name": "P0001_b2bcbe28_seg015",
+    "sequence": "P0001_b2bcbe28_seg015",
+    "model": "GPT-6 Extra",
+    "dataset": "HOT3D",
+    "method": "Object-Frame Bimanual IK with CMA-ES Grip Optimization",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "hand": 2.2004229226879097,
+    "tips": 1.3916116920618808,
+    "seconds": 1988.31,
+    "updated": "2026-12-14T16:57:46.927761+00:00",
+    "files": [
+      "grasp.py",
+      "plan.py",
+      "baseline.py",
+      "simulation.py",
+      "optimize.py",
+      "camera.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-hot3d-p0001_b2bcbe28_seg015",
+    "name": "P0001_b2bcbe28_seg015",
+    "sequence": "P0001_b2bcbe28_seg015",
+    "model": "Claude Opus 5.5",
+    "dataset": "HOT3D",
+    "method": "Post-hoc evaluation of bimanual pinch IK with servo feedforward",
+    "status": "interrupted",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 1.858179928730926,
+    "tips": 1.868212716757407,
+    "seconds": 1504.62,
+    "updated": "2026-12-14T16:49:43.246529+00:00",
+    "files": [
+      "build.py",
+      "grasp.py",
+      "retarget.py",
+      "plan.py",
+      "localsim.py",
+      "main.py"
+    ],
+    "note": "Post-hoc evaluation · Original run interrupted. Only the main.py benchmark adapter was added afterward."
+  },
+  {
+    "id": "astra-hot3d-p0003_ebdc6ff7_seg001",
+    "name": "P0003_ebdc6ff7_seg001",
+    "sequence": "P0003_ebdc6ff7_seg001",
+    "model": "GPT-6 Extra",
+    "dataset": "HOT3D",
+    "method": "Bimanual pad-constrained IK with wrist and object feedback",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.1445987726608458,
+    "tips": 1.1625582986287613,
+    "seconds": 1794.1,
+    "updated": "2026-12-14T16:54:32.723695+00:00",
+    "files": [
+      "plan.py",
+      "grasp.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-hot3d-p0003_ebdc6ff7_seg001",
+    "name": "P0003_ebdc6ff7_seg001",
+    "sequence": "P0003_ebdc6ff7_seg001",
+    "model": "Claude Opus 5.5",
+    "dataset": "HOT3D",
+    "method": "Bimanual keypoint-IK retargeting with pose-servo feedforward",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 1.2839924564081888,
+    "tips": 0.6385289544948914,
+    "seconds": 2131.99,
+    "updated": "2026-12-14T17:00:10.621343+00:00",
+    "files": [
+      "retarget.py",
+      "planner.py",
+      "reference_gap.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-hot3d-p0010_086ff32a_seg002",
+    "name": "P0010_086ff32a_seg002",
+    "sequence": "P0010_086ff32a_seg002",
+    "model": "GPT-6 Extra",
+    "dataset": "HOT3D",
+    "method": "Bimanual contact-guided predictive control",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "hand": 1.77301793899641,
+    "tips": 1.1661504761183348,
+    "seconds": 3958.25,
+    "updated": "2026-12-14T17:30:36.885114+00:00",
+    "files": [
+      "kinematics.py",
+      "plan.py",
+      "predict.cpp",
+      "control.py",
+      "observer.py",
+      "framing.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-hot3d-p0010_086ff32a_seg002",
+    "name": "P0010_086ff32a_seg002",
+    "sequence": "P0010_086ff32a_seg002",
+    "model": "Claude Opus 5.5",
+    "dataset": "HOT3D",
+    "method": "IK keypoint retargeting with contact-squeeze and wrist-servo feedforward",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 1.718409822767881,
+    "tips": 1.6433923142361682,
+    "seconds": 3312.66,
+    "updated": "2026-12-14T17:19:51.299994+00:00",
+    "files": [
+      "retarget.py",
+      "wrist_servo.py",
+      "plan.py",
+      "localsim.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-hot3d-p0011_cd22f5e0_seg006",
+    "name": "P0011_cd22f5e0_seg006",
+    "sequence": "P0011_cd22f5e0_seg006",
+    "model": "GPT-6 Extra",
+    "dataset": "HOT3D",
+    "method": "Contact-guided bimanual cup transfer",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "hand": 1.9784980844297735,
+    "tips": 1.2646821144193303,
+    "seconds": 1784.0,
+    "updated": "2026-12-14T16:54:22.642691+00:00",
+    "files": [
+      "grasp.py",
+      "plan.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-hot3d-p0011_cd22f5e0_seg006",
+    "name": "P0011_cd22f5e0_seg006",
+    "sequence": "P0011_cd22f5e0_seg006",
+    "model": "Claude Opus 5.5",
+    "dataset": "HOT3D",
+    "method": "Object-aware kinematic retargeting with servo-inverse feedforward and budgeted closed-loop wrist correction",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.076343213559105,
+    "tips": 2.0638665383477792,
+    "seconds": 3506.67,
+    "updated": "2026-12-14T17:23:05.318022+00:00",
+    "files": [
+      "kinematics.py",
+      "build_plan.py",
+      "plan.py",
+      "controller.py",
+      "policy_client.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-hot3d-p0013_a2b36677_seg007",
+    "name": "P0013_a2b36677_seg007",
+    "sequence": "P0013_a2b36677_seg007",
+    "model": "GPT-6 Extra",
+    "dataset": "HOT3D",
+    "method": "Contact-constrained bimanual IK with robust spline search",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "hand": 1.772765182778219,
+    "tips": 1.358442320950449,
+    "seconds": 1988.48,
+    "updated": "2026-12-14T16:57:47.197673+00:00",
+    "files": [
+      "plan.py",
+      "surrogate.py",
+      "refine.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-hot3d-p0013_a2b36677_seg007",
+    "name": "P0013_a2b36677_seg007",
+    "sequence": "P0013_a2b36677_seg007",
+    "model": "Claude Opus 5.5",
+    "dataset": "HOT3D",
+    "method": "analytic-closed-loop-ik-retargeting",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.6724508316886957,
+    "tips": 2.319440863461146,
+    "seconds": 2821.13,
+    "updated": "2026-12-14T17:11:39.845106+00:00",
+    "files": [
+      "retarget.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-hot3d-p0018_3271b3c2_seg004",
+    "name": "P0018_3271b3c2_seg004",
+    "sequence": "P0018_3271b3c2_seg004",
+    "model": "GPT-6 Extra",
+    "dataset": "HOT3D",
+    "method": "Bimanual Rim Pinch IK with Slip Feedback",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "hand": 1.6106533222791346,
+    "tips": 1.2960309928147802,
+    "seconds": 3203.7,
+    "updated": "2026-12-14T17:18:02.420258+00:00",
+    "files": [
+      "plan.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-hot3d-p0018_3271b3c2_seg004",
+    "name": "P0018_3271b3c2_seg004",
+    "sequence": "P0018_3271b3c2_seg004",
+    "model": "Claude Opus 5.5",
+    "dataset": "HOT3D",
+    "method": "Grasp-aware keypoint IK retargeting with pose-servo feedforward and solo-hand object orientation feedback",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 1.7839218447439762,
+    "tips": 2.0189988324330725,
+    "seconds": 3391.29,
+    "updated": "2026-12-14T17:21:10.005087+00:00",
+    "files": [
+      "src/ik.py",
+      "src/contact_ik.py",
+      "src/grasp.py",
+      "src/plan.py",
+      "src/localsim.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-hot3d-p0018_a74d82ff_seg010",
+    "name": "P0018_a74d82ff_seg010",
+    "sequence": "P0018_a74d82ff_seg010",
+    "model": "GPT-6 Extra",
+    "dataset": "HOT3D",
+    "method": "Bimanual Grasp Relay with Object Feedback",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "hand": 1.8444029567355067,
+    "tips": 1.5138956662785528,
+    "seconds": 1627.04,
+    "updated": "2026-12-14T16:51:45.754345+00:00",
+    "files": [
+      "kinematics.py",
+      "grasp.py",
+      "plan.py",
+      "motion.py",
+      "search.py",
+      "feedback.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-hot3d-p0018_a74d82ff_seg010",
+    "name": "P0018_a74d82ff_seg010",
+    "sequence": "P0018_a74d82ff_seg010",
+    "model": "Claude Opus 5.5",
+    "dataset": "HOT3D",
+    "method": "Contact-aware IK retargeting with closed-loop wrist and object-pose correction",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 1.4874257767112027,
+    "tips": 1.5179992299974883,
+    "seconds": 3064.03,
+    "updated": "2026-12-14T17:15:42.687957+00:00",
+    "files": [
+      "retarget.py",
+      "plan.py",
+      "controller.py",
+      "localsim.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-oakink2-b29ee6fc_st00",
+    "name": "b29ee6fc_st00",
+    "sequence": "scene_01__A001++seq__b29ee6fc3a226cd716ec__2023-04-27-19-39-19__st00",
+    "model": "GPT-6 Extra",
+    "dataset": "OakInk2",
+    "method": "Contact-balanced tripod grasp with wrist feedforward",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      80.0,
+      100.0,
+      80.0
+    ],
+    "hand": 1.9087879379941115,
+    "tips": 1.3454858487981394,
+    "seconds": 891.13,
+    "updated": "2026-12-14T16:06:05.102834+00:00",
+    "files": [
+      "grasp.py",
+      "plan.py",
+      "local_pipe.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-oakink2-b29ee6fc_st00",
+    "name": "b29ee6fc_st00",
+    "sequence": "scene_01__A001++seq__b29ee6fc3a226cd716ec__2023-04-27-19-39-19__st00",
+    "model": "Claude Opus 5.5",
+    "dataset": "OakInk2",
+    "method": "Object-centric keypoint IK with closed-loop slip compensation",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "hand": 2.2427574021139534,
+    "tips": 1.7226953034961174,
+    "seconds": 1963.5,
+    "updated": "2026-12-14T16:23:57.467840+00:00",
+    "files": [
+      "retarget_ik.py",
+      "grasp.py",
+      "localsim.py",
+      "controller.py",
+      "plan.py",
+      "policy.py",
+      "localeval.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-oakink2-b29ee6fc_st01",
+    "name": "b29ee6fc_st01",
+    "sequence": "scene_01__A001++seq__b29ee6fc3a226cd716ec__2023-04-27-19-39-19__st01",
+    "model": "GPT-6 Extra",
+    "dataset": "OakInk2",
+    "method": "Handle threading with inverse dynamics",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "hand": 1.9798213615939617,
+    "tips": 1.4399345238135939,
+    "seconds": 1772.83,
+    "updated": "2026-12-14T16:20:46.803545+00:00",
+    "files": [
+      "ik.py",
+      "adjust.py",
+      "plan.py",
+      "search.py",
+      "local_run.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-oakink2-b29ee6fc_st01",
+    "name": "b29ee6fc_st01",
+    "sequence": "scene_01__A001++seq__b29ee6fc3a226cd716ec__2023-04-27-19-39-19__st01",
+    "model": "Claude Opus 5.5",
+    "dataset": "OakInk2",
+    "method": "Contact-aware keypoint IK retargeting with object-anchored grasp and closed-loop wrist servoing",
+    "status": "failure",
+    "seeds": "3/5",
+    "sr": 60.0,
+    "auxiliary": [
+      60.0,
+      20.0,
+      60.0,
+      20.0
+    ],
+    "hand": 2.0289827083225993,
+    "tips": 1.5504254281451,
+    "seconds": 5221.21,
+    "updated": "2026-12-14T17:18:15.184794+00:00",
+    "files": [
+      "retarget_ik.py",
+      "planner.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-oakink2-72bb97ae_st00",
+    "name": "72bb97ae_st00",
+    "sequence": "scene_01__A003++seq__72bb97aefd7eff0c878f__2023-04-16-10-40-36__st00",
+    "model": "GPT-6 Extra",
+    "dataset": "OakInk2",
+    "method": "Contact-aware bimanual IK with fingertip preload",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "hand": 1.6168563438760266,
+    "tips": 0.9800053473888977,
+    "seconds": 1206.65,
+    "updated": "2026-12-14T16:43:23.042312+00:00",
+    "files": [
+      "ik.py",
+      "plan.py",
+      "pair.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-oakink2-72bb97ae_st00",
+    "name": "72bb97ae_st00",
+    "sequence": "scene_01__A003++seq__72bb97aefd7eff0c878f__2023-04-16-10-40-36__st00",
+    "model": "Claude Opus 5.5",
+    "dataset": "OakInk2",
+    "method": "Keypoint IK retargeting with radial grasp squeeze and object-centric wrist feedback",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.1535859678989526,
+    "tips": 1.791304989593657,
+    "seconds": 4462.37,
+    "updated": "2026-12-14T17:38:19.840719+00:00",
+    "files": [
+      "ik.py",
+      "controller.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-oakink2-29b5a6c1_st00",
+    "name": "29b5a6c1_st00",
+    "sequence": "scene_01__A004++seq__29b5a6c10c68857d1431__2023-04-28-19-00-55__st00",
+    "model": "GPT-6 Extra",
+    "dataset": "OakInk2",
+    "method": "Bimanual rim-lift IK with Jacobian grip preload",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "hand": 2.413583634463457,
+    "tips": 1.6638497121704077,
+    "seconds": 1769.07,
+    "updated": "2026-12-14T16:54:07.690002+00:00",
+    "files": [
+      "ik.py",
+      "plan.py",
+      "optimize.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-oakink2-29b5a6c1_st00",
+    "name": "29b5a6c1_st00",
+    "sequence": "scene_01__A004++seq__29b5a6c10c68857d1431__2023-04-28-19-00-55__st00",
+    "model": "Claude Opus 5.5",
+    "dataset": "OakInk2",
+    "method": "Correspondence-seeded multi-start hand IK replayed through a lead-and-feedback pose-servo controller",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.205015625445316,
+    "tips": 2.273024534101173,
+    "seconds": 2648.08,
+    "updated": "2026-12-14T17:08:46.699202+00:00",
+    "files": [
+      "retarget.py",
+      "ik.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-oakink2-529d7c75_st06",
+    "name": "529d7c75_st06",
+    "sequence": "scene_01__A005++seq__529d7c756240d5a9d5b3__2023-04-24-18-30-05__st06",
+    "model": "GPT-6 Extra",
+    "dataset": "OakInk2",
+    "method": "Force-Biased Tongs IK with Wrist Feedforward",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "hand": 3.034396264522007,
+    "tips": 1.9755577131824542,
+    "seconds": 1266.68,
+    "updated": "2026-12-14T16:45:45.311167+00:00",
+    "files": [
+      "grasp.py",
+      "plan.py",
+      "control.py",
+      "optimize.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-oakink2-529d7c75_st06",
+    "name": "529d7c75_st06",
+    "sequence": "scene_01__A005++seq__529d7c756240d5a9d5b3__2023-04-24-18-30-05__st06",
+    "model": "Claude Opus 5.5",
+    "dataset": "OakInk2",
+    "method": "Grasp-aware IK retargeting with servo-inverse wrist control",
+    "status": "failure",
+    "seeds": "4/5",
+    "sr": 80.0,
+    "auxiliary": [
+      80.0,
+      80.0,
+      80.0,
+      80.0
+    ],
+    "hand": 2.217321011327283,
+    "tips": 1.8809898885030538,
+    "seconds": 3862.02,
+    "updated": "2026-12-14T17:29:00.652051+00:00",
+    "files": [
+      "retarget.py",
+      "controller.py",
+      "policy.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-oakink2-fc88d84b_st00",
+    "name": "fc88d84b_st00",
+    "sequence": "scene_02__A001++seq__fc88d84bc8391e22a7e1__2023-04-15-19-24-52__st00",
+    "model": "GPT-6 Extra",
+    "dataset": "OakInk2",
+    "method": "Object-frame edge grasp with bimanual inverse kinematics",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "hand": 2.298784822173526,
+    "tips": 1.621928996879872,
+    "seconds": 841.66,
+    "updated": "2026-12-14T16:38:40.290945+00:00",
+    "files": [
+      "kinematics.py",
+      "grasp.py",
+      "plan.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-oakink2-fc88d84b_st00",
+    "name": "fc88d84b_st00",
+    "sequence": "scene_02__A001++seq__fc88d84bc8391e22a7e1__2023-04-15-19-24-52__st00",
+    "model": "Claude Opus 5.5",
+    "dataset": "OakInk2",
+    "method": "Two-stage keypoint IK retargeting with object-frame pinch shaping, collision clearance and feed-forward wrist playback",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "hand": 1.7435979637299355,
+    "tips": 1.072387381368514,
+    "seconds": 4474.35,
+    "updated": "2026-12-14T17:39:12.986342+00:00",
+    "files": [
+      "retarget.py",
+      "grasp.py",
+      "clearance.py",
+      "planner.py",
+      "controller.py",
+      "tools/localsim.py",
+      "tools/test_local.py",
+      "tools/sweep.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-oakink2-79e821de_st01",
+    "name": "79e821de_st01",
+    "sequence": "scene_02__A007++seq__79e821de8b915a202231__2023-04-19-09-48-20__st01",
+    "model": "GPT-6 Extra",
+    "dataset": "OakInk2",
+    "method": "Three-Finger Internal Grasp with Servo Feedforward",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "hand": 2.575623118606421,
+    "tips": 1.7388687452923626,
+    "seconds": 1223.89,
+    "updated": "2026-12-14T16:45:02.535304+00:00",
+    "files": [
+      "ik.py",
+      "plan.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-oakink2-79e821de_st01",
+    "name": "79e821de_st01",
+    "sequence": "scene_02__A007++seq__79e821de8b915a202231__2023-04-19-09-48-20__st01",
+    "model": "Claude Opus 5.5",
+    "dataset": "OakInk2",
+    "method": "keypoint-IK retargeting with servo-inverse wrist feedforward",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 1.819386690104911,
+    "tips": 1.1188475764095356,
+    "seconds": 3340.98,
+    "updated": "2026-12-14T17:20:19.624766+00:00",
+    "files": [
+      "retarget.py",
+      "ik.py",
+      "src/traj.py",
+      "src/controller.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-oakink2-20aed35d_st00",
+    "name": "20aed35d_st00",
+    "sequence": "scene_03__A004++seq__20aed35da30d4b869590__2023-04-22-18-45-27__st00",
+    "model": "GPT-6 Extra",
+    "dataset": "OakInk2",
+    "method": "Contact-Jacobian Tripod Grasp with Bimanual Spline Tracking",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "hand": 2.364440471736144,
+    "tips": 1.6718788908946174,
+    "seconds": 1000.73,
+    "updated": "2026-12-14T16:41:19.442680+00:00",
+    "files": [
+      "grasp.py",
+      "trajectory.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-oakink2-20aed35d_st00",
+    "name": "20aed35d_st00",
+    "sequence": "scene_03__A004++seq__20aed35da30d4b869590__2023-04-22-18-45-27__st00",
+    "model": "Claude Opus 5.5",
+    "dataset": "OakInk2",
+    "method": "Collision-aware MANO-to-Sharpa-Wave IK retargeting with closed-loop servo inversion",
+    "status": "failure",
+    "seeds": "1/5",
+    "sr": 20.0,
+    "auxiliary": [
+      20.0,
+      0.0,
+      20.0,
+      0.0
+    ],
+    "hand": 2.11962345031312,
+    "tips": 1.4286646772279938,
+    "seconds": 3868.79,
+    "updated": "2026-12-14T17:29:07.440239+00:00",
+    "files": [
+      "retarget.py",
+      "policy.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-oakink2-30dbe27d_st07",
+    "name": "30dbe27d_st07",
+    "sequence": "scene_03__A004++seq__30dbe27df1594aeb88dc__2023-04-26-19-57-17__st07",
+    "model": "GPT-6 Extra",
+    "dataset": "OakInk2",
+    "method": "Bimanual Mesh Pinch IK with Joint Pose Refinement",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 3.300880597106616,
+    "tips": 2.2949004427392774,
+    "seconds": 1109.64,
+    "updated": "2026-12-14T16:43:08.354894+00:00",
+    "files": [
+      "grasp.py",
+      "plan.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-oakink2-30dbe27d_st07",
+    "name": "30dbe27d_st07",
+    "sequence": "scene_03__A004++seq__30dbe27df1594aeb88dc__2023-04-26-19-57-17__st07",
+    "model": "Claude Opus 5.5",
+    "dataset": "OakInk2",
+    "method": "Collision-aware contact-anchored IK retargeting with feedforward pose-servo playback",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 1.6635769223970835,
+    "tips": 1.4124765210659902,
+    "seconds": 4525.25,
+    "updated": "2026-12-14T17:40:03.967722+00:00",
+    "files": [
+      "retarget.py",
+      "plan.py",
+      "controller.py",
+      "sim.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-oakink2-5d49e661_st03",
+    "name": "5d49e661_st03",
+    "sequence": "scene_04__A005++seq__5d49e661a8fd8b21f4e1__2023-04-25-20-21-13__st03",
+    "model": "GPT-6 Extra",
+    "dataset": "OakInk2",
+    "method": "Contact-constrained bimanual IK with servo feedforward",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "hand": 1.7202648094915574,
+    "tips": 1.5949502205927595,
+    "seconds": 1177.57,
+    "updated": "2026-12-14T16:44:16.282933+00:00",
+    "files": [
+      "grasp.py",
+      "trajectory.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-oakink2-5d49e661_st03",
+    "name": "5d49e661_st03",
+    "sequence": "scene_04__A005++seq__5d49e661a8fd8b21f4e1__2023-04-25-20-21-13__st03",
+    "model": "Claude Opus 5.5",
+    "dataset": "OakInk2",
+    "method": "Contact-aware keypoint IK plan tracking with servo feed-forward and object-pose feedback",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      20.0,
+      20.0,
+      20.0,
+      20.0
+    ],
+    "hand": 1.8376686576225787,
+    "tips": 2.0192640011852077,
+    "seconds": 3876.98,
+    "updated": "2026-12-14T17:29:15.699203+00:00",
+    "files": [
+      "kinematics.py",
+      "plan.py",
+      "controller.py",
+      "build_plan.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-dexterhand-cuboid_00_16200",
+    "name": "Cuboid_00_16200",
+    "sequence": "Cuboid_00_16200",
+    "model": "GPT-6 Extra",
+    "dataset": "DexterHand",
+    "method": "Contact IK with constrained hand alignment and adaptive wrist control",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 6.21032594451597,
+    "tips": 4.535143669207946,
+    "seconds": 1268.23,
+    "updated": "2026-12-14T16:11:37.425904+00:00",
+    "files": [
+      "grasp.py",
+      "fit.py",
+      "control.py",
+      "pipe_stream.py",
+      "local_eval.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-dexterhand-cuboid_00_16200",
+    "name": "Cuboid_00_16200",
+    "sequence": "Cuboid_00_16200",
+    "model": "Claude Opus 5.5",
+    "dataset": "DexterHand",
+    "method": "Keypoint IK retargeting with object-feedback wrist correction",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.9500466106591845,
+    "tips": 2.947512291109706,
+    "seconds": 1866.83,
+    "updated": "2026-12-14T16:21:36.027946+00:00",
+    "files": [
+      "retarget.py",
+      "grasp.py",
+      "feedback.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-dexterhand-cuboid_01_35430",
+    "name": "Cuboid_01_35430",
+    "sequence": "Cuboid_01_35430",
+    "model": "GPT-6 Extra",
+    "dataset": "DexterHand",
+    "method": "Pivoting Scissor Grasp IK",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 3.2391639021900587,
+    "tips": 1.9918115168898443,
+    "seconds": 2389.31,
+    "updated": "2026-12-14T16:31:03.284398+00:00",
+    "files": [
+      "ik.py",
+      "plan.py",
+      "pipe_io.py",
+      "local.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-dexterhand-cuboid_01_35430",
+    "name": "Cuboid_01_35430",
+    "sequence": "Cuboid_01_35430",
+    "model": "Claude Opus 5.5",
+    "dataset": "DexterHand",
+    "method": "Keypoint IK retargeting with CEM-optimized offsets and closed-loop object-pose wrist servo",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.6370594467439283,
+    "tips": 2.37264799590209,
+    "seconds": 5090.08,
+    "updated": "2026-12-14T17:16:04.054593+00:00",
+    "files": [
+      "retarget.py",
+      "localsim.py",
+      "optimize.py",
+      "offsets_to_plan.py",
+      "build_plan.py",
+      "controller.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-dexterhand-cuboid_01_5880",
+    "name": "Cuboid_01_5880",
+    "sequence": "Cuboid_01_5880",
+    "model": "GPT-6 Extra",
+    "dataset": "DexterHand",
+    "method": "Hybrid Edge Grasp with Pose Trajectory Optimization",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      0.0,
+      0.0
+    ],
+    "hand": 3.9869839348980327,
+    "tips": 2.9897623510973346,
+    "seconds": 1197.01,
+    "updated": "2026-12-14T16:26:02.114373+00:00",
+    "files": [
+      "grasp.py",
+      "plan.py",
+      "evaluate.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-dexterhand-cuboid_01_5880",
+    "name": "Cuboid_01_5880",
+    "sequence": "Cuboid_01_5880",
+    "model": "Claude Opus 5.5",
+    "dataset": "DexterHand",
+    "method": "Keypoint IK retargeting with robust sampling-based (CEM) wrist/finger correction and closed-loop object-pose wrist feedback",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.4709012613677075,
+    "tips": 2.229340969567818,
+    "seconds": 5404.93,
+    "updated": "2026-12-14T17:38:01.835705+00:00",
+    "files": [
+      "retarget_ik.py",
+      "planner.py",
+      "localsim.py",
+      "evalsim.py",
+      "controller.py",
+      "setup_local.py",
+      "optimize.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-dexterhand-cuboid_02_4890",
+    "name": "Cuboid_02_4890",
+    "sequence": "Cuboid_02_4890",
+    "model": "GPT-6 Extra",
+    "dataset": "DexterHand",
+    "method": "Five-finger cage IK with pose feedback",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      100.0,
+      20.0,
+      0.0,
+      0.0
+    ],
+    "hand": 6.644517558555767,
+    "tips": 5.0142381322886065,
+    "seconds": 1408.33,
+    "updated": "2026-12-14T16:48:06.954696+00:00",
+    "files": [
+      "grasp.py",
+      "control.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-dexterhand-cuboid_02_4890",
+    "name": "Cuboid_02_4890",
+    "sequence": "Cuboid_02_4890",
+    "model": "Claude Opus 5.5",
+    "dataset": "DexterHand",
+    "method": "kinematic-mano-retargeting-replay",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 1.6148548507181595,
+    "tips": 1.2617973460400342,
+    "seconds": 1810.0,
+    "updated": "2026-12-14T16:54:48.620754+00:00",
+    "files": [
+      "retarget.py",
+      "planner.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-dexterhand-cylinder_00_15030",
+    "name": "Cylinder_00_15030",
+    "sequence": "Cylinder_00_15030",
+    "model": "GPT-6 Extra",
+    "dataset": "DexterHand",
+    "method": "Contact-balanced grasp with slip-compensated wrist tracking",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 6.087924902136296,
+    "tips": 4.812652049550861,
+    "seconds": 1629.67,
+    "updated": "2026-12-14T16:51:48.290082+00:00",
+    "files": [
+      "grasp.py",
+      "fit.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-dexterhand-cylinder_00_15030",
+    "name": "Cylinder_00_15030",
+    "sequence": "Cylinder_00_15030",
+    "model": "Claude Opus 5.5",
+    "dataset": "DexterHand",
+    "method": "hand-plan-ik: correspondence-based wrist plan with per-finger inverse kinematics",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 1.9793367715135073,
+    "tips": 1.7926311141075195,
+    "seconds": 2074.12,
+    "updated": "2026-12-14T16:59:12.750455+00:00",
+    "files": [
+      "retarget/kinematics.py",
+      "retarget/plan.py",
+      "retarget/build_plan.py",
+      "retarget/controller.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-dexterhand-plate_00_12810",
+    "name": "Plate_00_12810",
+    "sequence": "Plate_00_12810",
+    "model": "GPT-6 Extra",
+    "dataset": "DexterHand",
+    "method": "Balanced five-finger pinch with wrist-frame slip feedback",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 5.9099398811201365,
+    "tips": 5.07723876860396,
+    "seconds": 1940.84,
+    "updated": "2026-12-14T16:56:59.472126+00:00",
+    "files": [
+      "grasp.py",
+      "motion.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-dexterhand-plate_00_12810",
+    "name": "Plate_00_12810",
+    "sequence": "Plate_00_12810",
+    "model": "Claude Opus 5.5",
+    "dataset": "DexterHand",
+    "method": "Contact-preserving IK retargeting with feedforward replay and bounded plate-orientation wrist feedback",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.662555840428593,
+    "tips": 3.7225820695444423,
+    "seconds": 2545.57,
+    "updated": "2026-12-14T17:07:04.197853+00:00",
+    "files": [
+      "retarget.py",
+      "reference.py",
+      "feedback.py",
+      "build_plan.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-dexterhand-plate_00_29910",
+    "name": "Plate_00_29910",
+    "sequence": "Plate_00_29910",
+    "model": "GPT-6 Extra",
+    "dataset": "DexterHand",
+    "method": "Alternating Finger Gait with Plate Angle Feedback",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      0.0,
+      100.0,
+      0.0
+    ],
+    "hand": 3.0842175966729153,
+    "tips": 2.0410771228691815,
+    "seconds": 1390.32,
+    "updated": "2026-12-14T16:47:48.961347+00:00",
+    "files": [
+      "grasp.py",
+      "control.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-dexterhand-plate_00_29910",
+    "name": "Plate_00_29910",
+    "sequence": "Plate_00_29910",
+    "model": "Claude Opus 5.5",
+    "dataset": "DexterHand",
+    "method": "Fixed face-pinch grasp with per-frame wrist pose optimisation",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 4.139558877000422,
+    "tips": 3.2374010803479174,
+    "seconds": 1743.61,
+    "updated": "2026-12-14T16:53:42.246780+00:00",
+    "files": [
+      "kin.py",
+      "plan.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-dexterhand-prism_00_5640",
+    "name": "Prism_00_5640",
+    "sequence": "Prism_00_5640",
+    "model": "GPT-6 Extra",
+    "dataset": "DexterHand",
+    "method": "Scenario-Specific Receding-Horizon Prism Rolling",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      20.0,
+      100.0,
+      20.0
+    ],
+    "hand": 2.7452790338779907,
+    "tips": 1.9600159688534995,
+    "seconds": 4697.5,
+    "updated": "2026-12-14T17:42:56.143762+00:00",
+    "files": [
+      "grasp.py",
+      "search.py",
+      "refine.py",
+      "plan.py",
+      "worlds.py",
+      "optimize.py",
+      "regrasp.py",
+      "pack.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-dexterhand-prism_00_5640",
+    "name": "Prism_00_5640",
+    "sequence": "Prism_00_5640",
+    "model": "Claude Opus 5.5",
+    "dataset": "DexterHand",
+    "method": "Contact-aware IK retargeting with sim-in-the-loop CEM trajectory optimisation",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.156543623537632,
+    "tips": 2.2216165054321304,
+    "seconds": 4071.66,
+    "updated": "2026-12-14T17:32:30.305449+00:00",
+    "files": [
+      "prism_geom.py",
+      "retarget.py",
+      "localsim.py",
+      "optimize.py",
+      "build_plan.py",
+      "controller.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-dexterhand-ring_00_11700",
+    "name": "Ring_00_11700",
+    "sequence": "Ring_00_11700",
+    "model": "GPT-6 Extra",
+    "dataset": "DexterHand",
+    "method": "Closed-Loop Finger Gait for In-Hand Ring Rotation",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      100.0,
+      100.0
+    ],
+    "hand": 2.0612039089794796,
+    "tips": 1.3030152597279148,
+    "seconds": 1510.27,
+    "updated": "2026-12-14T16:49:48.923797+00:00",
+    "files": [
+      "grasp.py",
+      "control.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-dexterhand-ring_00_11700",
+    "name": "Ring_00_11700",
+    "sequence": "Ring_00_11700",
+    "model": "Claude Opus 5.5",
+    "dataset": "DexterHand",
+    "method": "Open-loop keypoint IK retarget of the reference hand, streamed as wrist pose and finger targets (ring spin unsolved)",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 1.7229670636548988,
+    "tips": 1.9990570478386567,
+    "seconds": 2885.98,
+    "updated": "2026-12-14T17:12:44.703360+00:00",
+    "files": [
+      "handik.py",
+      "plan.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-dexterhand-ring_00_7440",
+    "name": "Ring_00_7440",
+    "sequence": "Ring_00_7440",
+    "model": "GPT-6 Extra",
+    "dataset": "DexterHand",
+    "method": "Contact-aware pinch IK with wrist slip compensation",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      100.0,
+      100.0,
+      0.0,
+      0.0
+    ],
+    "hand": 4.230801544126784,
+    "tips": 2.677089141171877,
+    "seconds": 1909.12,
+    "updated": "2026-12-14T16:56:27.831698+00:00",
+    "files": [
+      "grasp.py",
+      "track.py",
+      "control.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-dexterhand-ring_00_7440",
+    "name": "Ring_00_7440",
+    "sequence": "Ring_00_7440",
+    "model": "Claude Opus 5.5",
+    "dataset": "DexterHand",
+    "method": "Keypoint-IK retargeting with a ring-plane/radial grasp bias and closed-loop wrist-object tracking",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.1187906862093056,
+    "tips": 2.1254095955568375,
+    "seconds": 4812.87,
+    "updated": "2026-12-14T17:44:51.586374+00:00",
+    "files": [
+      "handmap.py",
+      "kinematics.py",
+      "reference.py",
+      "policy.py",
+      "controller.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-arctic-s01-box_use_01",
+    "name": "s01-box_use_01",
+    "sequence": "s01-box_use_01",
+    "model": "GPT-6 Extra",
+    "dataset": "ARCTIC",
+    "method": "Phase-locked bimanual IK with grip preload",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.7808994121406463,
+    "tips": 2.3990845570316184,
+    "seconds": 1570.16,
+    "updated": "2026-12-14T18:24:43.312661+00:00",
+    "files": [
+      "grasp.py",
+      "plan.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-arctic-s01-box_use_01",
+    "name": "s01-box_use_01",
+    "sequence": "s01-box_use_01",
+    "model": "Claude Opus 5.5",
+    "dataset": "ARCTIC",
+    "method": "Keypoint-IK replay with servo feed-forward, bimanual squeeze and object-pose feedback",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 6.382294312849478,
+    "tips": 7.3761238991620575,
+    "seconds": 2369.26,
+    "updated": "2026-12-14T18:38:02.412014+00:00",
+    "files": [
+      "ik.py",
+      "plan.py",
+      "tools/summary.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-arctic-s01-espressomachine_use_02",
+    "name": "s01-espressomachine_use_02",
+    "sequence": "s01-espressomachine_use_02",
+    "model": "GPT-6 Extra",
+    "dataset": "ARCTIC",
+    "method": "Bimanual Contact IK with Wrist Wrench Feedforward and Pose Feedback",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 6.451375988813744,
+    "tips": 6.68037871684461,
+    "seconds": 1983.8,
+    "updated": "2026-12-14T18:31:36.946661+00:00",
+    "files": [
+      "ik.py",
+      "grasp.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-arctic-s01-espressomachine_use_02",
+    "name": "s01-espressomachine_use_02",
+    "sequence": "s01-espressomachine_use_02",
+    "model": "Claude Opus 5.5",
+    "dataset": "ARCTIC",
+    "method": "Keypoint-IK retargeting with feed-forward wrist servo tracking and load-compensated bimanual grasp",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 4.05564942375676,
+    "tips": 3.815617482376165,
+    "seconds": 1665.13,
+    "updated": "2026-12-14T18:26:18.282320+00:00",
+    "files": [
+      "retarget.py",
+      "policy.py",
+      "grasp.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-arctic-s01-ketchup_use_02",
+    "name": "s01-ketchup_use_02",
+    "sequence": "s01-ketchup_use_02",
+    "model": "GPT-6 Extra",
+    "dataset": "ARCTIC",
+    "method": "Contact-guided bimanual IK with sampled handover",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.5402114894024193,
+    "tips": 1.7572413177629058,
+    "seconds": 1608.03,
+    "updated": "2026-12-14T18:25:21.181684+00:00",
+    "files": [
+      "plan.py",
+      "grasp.py",
+      "handover.py",
+      "optimize.py",
+      "hold.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-arctic-s01-ketchup_use_02",
+    "name": "s01-ketchup_use_02",
+    "sequence": "s01-ketchup_use_02",
+    "model": "Claude Opus 5.5",
+    "dataset": "ARCTIC",
+    "method": "Keypoint-IK retargeting with contact-gated bimanual squeeze and wrist servo feed-forward",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 3.502888145215721,
+    "tips": 4.6225173615191775,
+    "seconds": 1535.61,
+    "updated": "2026-12-14T18:24:08.760873+00:00",
+    "files": [
+      "retarget.py",
+      "grasp.py",
+      "plan.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-arctic-s01-mixer_use_01",
+    "name": "s01-mixer_use_01",
+    "sequence": "s01-mixer_use_01",
+    "model": "GPT-6 Extra",
+    "dataset": "ARCTIC",
+    "method": "Bimanual contact-aware IK with wrist shooting and pose feedback",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": null,
+    "tips": null,
+    "seconds": 1430.36,
+    "updated": "2026-12-14T18:22:23.513975+00:00",
+    "files": [
+      "plan.py",
+      "feedback.py",
+      "optimize.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-arctic-s01-mixer_use_01",
+    "name": "s01-mixer_use_01",
+    "sequence": "s01-mixer_use_01",
+    "model": "Claude Opus 5.5",
+    "dataset": "ARCTIC",
+    "method": "Object-aware keypoint IK retargeting with servo feed-forward, bimanual contact squeeze and object-pose feedback",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.161320296521494,
+    "tips": 1.845460443182476,
+    "seconds": 2741.23,
+    "updated": "2026-12-14T18:44:14.385497+00:00",
+    "files": [
+      "retarget.py",
+      "build_plan.py",
+      "controller.py",
+      "sim_local.py",
+      "optimize_residual.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-arctic-s04-microwave_use_02",
+    "name": "s04-microwave_use_02",
+    "sequence": "s04-microwave_use_02",
+    "model": "GPT-6 Extra",
+    "dataset": "ARCTIC",
+    "method": "Bimanual Contact IK with Hinge Feedback",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 8.527173473682247,
+    "tips": 9.194915189951953,
+    "seconds": 1852.31,
+    "updated": "2026-12-14T18:29:25.461137+00:00",
+    "files": [
+      "plan.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-arctic-s04-microwave_use_02",
+    "name": "s04-microwave_use_02",
+    "sequence": "s04-microwave_use_02",
+    "model": "Claude Opus 5.5",
+    "dataset": "ARCTIC",
+    "method": "Keypoint-IK retargeting with feed-forward wrist servo compensation and weight-support control",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": null,
+    "tips": null,
+    "seconds": 2788.97,
+    "updated": "2026-12-14T18:45:02.122706+00:00",
+    "files": [
+      "keypoint_ik.py",
+      "plan.py",
+      "contact_plan.py",
+      "plan_math.py",
+      "controller.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-arctic-s04-waffleiron_use_02",
+    "name": "s04-waffleiron_use_02",
+    "sequence": "s04-waffleiron_use_02",
+    "model": "GPT-6 Extra",
+    "dataset": "ARCTIC",
+    "method": "Bimanual inverse dynamics with CMA-ES wrist optimization and pose feedback",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 1.715557519756105,
+    "tips": 0.9819305835894788,
+    "seconds": 2098.83,
+    "updated": "2026-12-14T18:33:31.986011+00:00",
+    "files": [
+      "plan.py",
+      "optimize.py",
+      "track.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-arctic-s04-waffleiron_use_02",
+    "name": "s04-waffleiron_use_02",
+    "sequence": "s04-waffleiron_use_02",
+    "model": "Claude Opus 5.5",
+    "dataset": "ARCTIC",
+    "method": "Keypoint IK with object feedback and closed-loop wrist control",
+    "status": "interrupted",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.026901695834585,
+    "tips": 1.6844131594295249,
+    "seconds": 1481.15,
+    "updated": "2026-12-14T18:23:14.309369+00:00",
+    "files": [
+      "retarget.py",
+      "grasp.py",
+      "plan.py",
+      "controller.py",
+      "localsim.py",
+      "main.py"
+    ],
+    "note": "Post-hoc evaluation · The session ended before packaging. The final controller and saved plan were evaluated unchanged."
+  },
+  {
+    "id": "astra-arctic-s06-laptop_use_01_retake",
+    "name": "s06-laptop_use_01_retake",
+    "sequence": "s06-laptop_use_01_retake",
+    "model": "GPT-6 Extra",
+    "dataset": "ARCTIC",
+    "method": "Bimanual IK with phased contact optimization and wrist feedback",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": null,
+    "tips": null,
+    "seconds": 1807.35,
+    "updated": "2026-12-14T18:28:40.507397+00:00",
+    "files": [
+      "plan.py",
+      "optimize.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-arctic-s06-laptop_use_01_retake",
+    "name": "s06-laptop_use_01_retake",
+    "sequence": "s06-laptop_use_01_retake",
+    "model": "Claude Opus 5.5",
+    "dataset": "ARCTIC",
+    "method": "Keypoint IK retargeting with servo feedforward and contact-gated grip",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": null,
+    "tips": null,
+    "seconds": 1830.72,
+    "updated": "2026-12-14T18:29:03.875810+00:00",
+    "files": [
+      "retarget_ik.py",
+      "grip_schedule.py",
+      "build_plan.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-arctic-s07-capsulemachine_use_02",
+    "name": "s07-capsulemachine_use_02",
+    "sequence": "s07-capsulemachine_use_02",
+    "model": "GPT-6 Extra",
+    "dataset": "ARCTIC",
+    "method": "Bimanual keypoint IK with staged MuJoCo trajectory shooting",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.296376373707676,
+    "tips": 1.7141606641830651,
+    "seconds": 1500.19,
+    "updated": "2026-12-14T18:23:33.350404+00:00",
+    "files": [
+      "plan.py",
+      "optimize.py",
+      "refine.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-arctic-s07-capsulemachine_use_02",
+    "name": "s07-capsulemachine_use_02",
+    "sequence": "s07-capsulemachine_use_02",
+    "model": "Claude Opus 5.5",
+    "dataset": "ARCTIC",
+    "method": "Keypoint-IK retargeting with wrist servo feed-forward, bimanual squeeze and lid friction-drive",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 4.234876080232057,
+    "tips": 4.872016039703463,
+    "seconds": 1869.7,
+    "updated": "2026-12-14T18:29:42.865061+00:00",
+    "files": [
+      "retarget_ik.py",
+      "grasp.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-arctic-s07-notebook_use_01",
+    "name": "s07-notebook_use_01",
+    "sequence": "s07-notebook_use_01",
+    "model": "GPT-6 Extra",
+    "dataset": "ARCTIC",
+    "method": "Bimanual Jacobian IK with simulation-optimized grasp offsets",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": null,
+    "tips": null,
+    "seconds": 1058.46,
+    "updated": "2026-12-14T18:16:11.621097+00:00",
+    "files": [
+      "plan.py",
+      "grasp.py",
+      "search.py",
+      "refine.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-arctic-s07-notebook_use_01",
+    "name": "s07-notebook_use_01",
+    "sequence": "s07-notebook_use_01",
+    "model": "Claude Opus 5.5",
+    "dataset": "ARCTIC",
+    "method": "Contact-aware keypoint IK with inverse-dynamics wrist servo feed-forward and object-feedback grasp control",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.677268305993926,
+    "tips": 3.784031789186499,
+    "seconds": 2722.13,
+    "updated": "2026-12-14T18:43:55.293086+00:00",
+    "files": [
+      "retarget.py",
+      "contacts.py",
+      "press.py",
+      "build_plan.py",
+      "plan.py",
+      "controller.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "astra-arctic-s10-phone_use_01_retake",
+    "name": "s10-phone_use_01_retake",
+    "sequence": "s10-phone_use_01_retake",
+    "model": "GPT-6 Extra",
+    "dataset": "ARCTIC",
+    "method": "Bimanual contact-guided IK with wrist servo compensation",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": null,
+    "tips": null,
+    "seconds": 2000.15,
+    "updated": "2026-12-14T18:31:53.307707+00:00",
+    "files": [
+      "plan.py",
+      "grip.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "opus-arctic-s10-phone_use_01_retake",
+    "name": "s10-phone_use_01_retake",
+    "sequence": "s10-phone_use_01_retake",
+    "model": "Claude Opus 5.5",
+    "dataset": "ARCTIC",
+    "method": "Keypoint IK retargeting with fingertip squeeze IK and feed-forward wrist servo tracking",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": null,
+    "tips": null,
+    "seconds": 1741.81,
+    "updated": "2026-12-14T18:27:34.973244+00:00",
+    "files": [
+      "keypoint_ik.py",
+      "plan_ik.py",
+      "grasp_squeeze.py",
+      "squeeze_ik.py",
+      "tracking.py",
+      "sim_local.py",
       "main.py"
     ]
   }

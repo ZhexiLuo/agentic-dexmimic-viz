@@ -4,6 +4,7 @@ const task = cases.find(item => item.id === id);
 document.title = `${task.dataset} ${id} · ${task.model} · Agentic DexMimic`;
 document.querySelector('h1').textContent = task.method;
 document.querySelector('.eyebrow').textContent = `${task.dataset} / ${task.model}`;
+if (task.note) document.querySelector('h1').after(task.note);
 
 const source = document.querySelector('#source');
 const tablist = source.querySelector('[role="tablist"]');
