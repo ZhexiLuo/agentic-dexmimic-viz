@@ -2065,6 +2065,31 @@
     ]
   },
   {
+    "id": "goal-dexterhand-plate_00_12810",
+    "name": "Plate_00_12810",
+    "sequence": "Plate_00_12810",
+    "model": "Astra 6.3 · Goal",
+    "dataset": "DexterHand",
+    "method": "Slip-compensated plate grasp with constrained wrist fitting",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      100.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 5.7188652975966585,
+    "tips": 4.238860724266731,
+    "seconds": 1139.22,
+    "updated": "2026-12-15T10:18:45.721000+00:00",
+    "files": [
+      "grasp.py",
+      "main.py"
+    ]
+  },
+  {
     "id": "opus-dexterhand-plate_00_12810",
     "name": "Plate_00_12810",
     "sequence": "Plate_00_12810",
@@ -2286,6 +2311,34 @@
     ]
   },
   {
+    "id": "goal-dexterhand-ring_00_7440",
+    "name": "Ring_00_7440",
+    "sequence": "Ring_00_7440",
+    "model": "Astra 6.3 · Goal",
+    "dataset": "DexterHand",
+    "method": "MuJoCo beam search · Open-loop commands precomputed for each evaluation seed",
+    "status": "success",
+    "seeds": "5/5",
+    "sr": 100.0,
+    "auxiliary": [
+      100.0,
+      0.0,
+      100.0,
+      0.0
+    ],
+    "hand": 2.4014576730258623,
+    "tips": 2.248904162831509,
+    "seconds": 3592.68,
+    "updated": "2026-12-15T10:59:39.185000+00:00",
+    "files": [
+      "optimize.py",
+      "motion.py",
+      "plant.py",
+      "search.py",
+      "main.py"
+    ]
+  },
+  {
     "id": "opus-dexterhand-ring_00_7440",
     "name": "Ring_00_7440",
     "sequence": "Ring_00_7440",
@@ -2339,6 +2392,44 @@
       "plan.py",
       "main.py"
     ]
+  },
+  {
+    "id": "goal-arctic-s01-box_use_01",
+    "name": "s01-box_use_01",
+    "sequence": "s01-box_use_01",
+    "model": "Astra 6.3 · Goal",
+    "dataset": "ARCTIC",
+    "method": "Bimanual bounded IK and sampling-based model predictive control · Two-hour time limit reached",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      20.0,
+      100.0,
+      20.0,
+      100.0
+    ],
+    "hand": 2.2324285560538715,
+    "tips": 1.3959432083848988,
+    "seconds": 7200.0,
+    "updated": "2026-12-15T11:59:46.493553+00:00",
+    "files": [
+      "plan.py",
+      "grasp.py",
+      "predict.py",
+      "offline/reference_data.py",
+      "offline/sim.py",
+      "offline/search.py",
+      "offline/phases.py",
+      "offline/extend.py",
+      "offline/world.py",
+      "offline/ensemble.py",
+      "offline/late.py",
+      "offline/pack.py",
+      "offline/regrasp.py",
+      "main.py"
+    ],
+    "session": "timeout"
   },
   {
     "id": "opus-arctic-s01-box_use_01",
@@ -2554,6 +2645,31 @@
     "updated": "2026-12-14T18:29:25.461137+00:00",
     "files": [
       "plan.py",
+      "main.py"
+    ]
+  },
+  {
+    "id": "goal-arctic-s04-microwave_use_02",
+    "name": "s04-microwave_use_02",
+    "sequence": "s04-microwave_use_02",
+    "model": "Astra 6.3 · Goal",
+    "dataset": "ARCTIC",
+    "method": "Bounded bimanual IK with door pinch and load sharing",
+    "status": "failure",
+    "seeds": "0/5",
+    "sr": 0.0,
+    "auxiliary": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "hand": 2.9547793075156616,
+    "tips": 2.182557993475642,
+    "seconds": 1329.7,
+    "updated": "2026-12-15T10:21:56.195000+00:00",
+    "files": [
+      "planner.py",
       "main.py"
     ]
   },
